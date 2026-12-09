@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Riyaj Shaik — AI/ML & Full-Stack Engineer</title>
+<meta name="description" content="Riyaj Shaik: AI/ML and full-stack engineer (fresher). RAG and LLM apps in Python with FastAPI, Gemini and FAISS; full-stack apps with Node.js, Express and MongoDB. Based in Hyderabad.">
+<meta property="og:title" content="Riyaj Shaik — AI/ML & Full-Stack Engineer">
+<meta property="og:description" content="RAG and LLM applications in Python, full-stack web apps, B.Tech CSE 2026. Open to AI/ML, GenAI, Python and SDE roles.">
+<meta property="og:image" content="https://github.com/Riyaj-shaik.png">
+<link rel="icon" href="https://github.com/Riyaj-shaik.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbfbfa;--surface:#ffffff;--text:#1a1c1e;--muted:#5d6470;--line:#e4e6ea;
+  --accent:#3b5bdb;--accent-soft:#edf1ff;--chip:#f1f3f5;
+}
+@media (prefers-color-scheme: dark){
+  :root{--bg:#0f1115;--surface:#171a20;--text:#e8eaed;--muted:#9aa1ad;--line:#262a33;
+    --accent:#8ca4ff;--accent-soft:#1c2340;--chip:#20242c;}
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:16px/1.6 Inter,system-ui,-apple-system,Segoe UI,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+nav .brand{font-weight:700;color:var(--text)}
+nav ul{display:flex;gap:20px;list-style:none;font-size:14px}
+nav ul a{color:var(--muted)}
+header{padding:72px 0 48px}
+.hero{display:flex;gap:32px;align-items:center}
+.hero img{width:112px;height:112px;border-radius:50%;border:1px solid var(--line);flex:none}
+.eyebrow{font:500 13px/1 'JetBrains Mono',monospace;color:var(--accent);letter-spacing:.02em}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.15;margin:10px 0 12px;letter-spacing:-.02em}
+.lead{color:var(--muted);font-size:18px;max-width:640px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:8px;border:1px solid var(--line);color:var(--text);font-weight:500;font-size:15px;background:var(--surface)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn:hover{text-decoration:none;border-color:var(--accent)}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:20px;color:var(--muted);font-size:14px}
+section{padding:48px 0;border-top:1px solid var(--line)}
+h2{font-size:22px;margin-bottom:24px;letter-spacing:-.01em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column}
+.card.feature{border-color:color-mix(in srgb,var(--accent) 35%,var(--line))}
+.card h3{font-size:17px;margin-bottom:8px;line-height:1.35}
+.card p{color:var(--muted);font-size:15px;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
+.tag{font:500 12px/1 'JetBrains Mono',monospace;background:var(--chip);color:var(--muted);padding:6px 8px;border-radius:6px}
+.links{display:flex;gap:16px;font-size:14px;font-weight:500}
+.badge{display:inline-block;font-size:11px;font-weight:600;color:var(--accent);background:var(--accent-soft);padding:3px 8px;border-radius:99px;margin-bottom:10px;align-self:flex-start}
+.exp{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px}
+.exp-head{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px;margin-bottom:10px}
+.exp-head span{color:var(--muted);font-size:14px}
+ul.bul{padding-left:18px;color:var(--muted)}
+ul.bul li{margin:6px 0}
+.skills{display:grid;grid-template-columns:160px 1fr;gap:12px 20px}
+.skills dt{font-weight:600;font-size:15px}
+.skills dd{display:flex;flex-wrap:wrap;gap:6px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+footer{padding:40px 0 60px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+@media (max-width:640px){
+  nav ul{display:none}
+  .hero{flex-direction:column;align-items:flex-start;gap:20px}
+  .hero img{width:88px;height:88px}
+  header{padding:40px 0 32px}
+  .skills{grid-template-columns:1fr;gap:4px}
+  .skills dd{margin-bottom:12px}
+  .two{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="#">Riyaj Shaik</a>
+  <ul><li><a href="#projects">Projects</a></li><li><a href="#experience">Experience</a></li><li><a href="#skills">Skills</a></li><li><a href="#contact">Contact</a></li></ul>
+</div></nav>
+
+<header><div class="wrap hero">
+  <img src="https://github.com/Riyaj-shaik.png" alt="Riyaj Shaik">
+  <div>
+    <div class="eyebrow">AI/ML &amp; FULL-STACK ENGINEER · FRESHER</div>
+    <h1>I build LLM, RAG and full-stack applications.</h1>
+    <p class="lead">B.Tech CSE graduate (2026, CGPA 8.36) and AI Intern at Resolence, Hyderabad. I work in Python with FastAPI, Gemini and FAISS, and build web apps with Node.js, Express, MongoDB and React.</p>
+    <div class="cta">
+      <a class="btn primary" href="Riyaj_Shaik_Resume.pdf" target="_blank" rel="noopener">Download resume</a>
+      <a class="btn" href="https://github.com/Riyaj-shaik" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/riyaj-shaik" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="mailto:riyajshaik05@gmail.com">Email me</a>
+    </div>
+    <div class="meta"><span>📍 Hyderabad, India</span><span>✅ Immediate joiner</span><span>🧭 Open to Hyderabad, Bengaluru, Chennai, Pune, Mumbai, Vizag or remote</span></div>
+  </div>
+</div></header>
+
+<section id="projects"><div class="wrap">
+  <h2>Projects</h2>
+  <div class="grid">
+    <article class="card feature">
+      <span class="badge">GenAI · RAG</span>
+      <h3>AI Research &amp; Knowledge Assistant</h3>
+      <p>FastAPI service with 16 REST endpoints for PDF upload, RAG question answering with citations, summarization and document comparison. Hybrid semantic + keyword search, multi-turn conversation memory, a TensorFlow classifier that auto-tags uploads, and 12 Pytest integration tests.</p>
+      <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Gemini</span><span class="tag">FAISS</span><span class="tag">TensorFlow</span><span class="tag">Pytest</span></div>
+      <div class="links"><a href="https://github.com/Riyaj-shaik/AI-Research-Knowledge-Assistant" target="_blank" rel="noopener">Code →</a></div>
+    </article>
+    <article class="card feature">
+      <span class="badge">LLM agent</span>
+      <h3>Persona-Adaptive Customer Support Agent</h3>
+      <p>Classifies each message into one of 3 personas with Gemini structured JSON output and adapts tone, depth and format. Replies are grounded with RAG over a FAISS-indexed TXT/Markdown/PDF knowledge base; escalates to a human with a JSON handoff when confidence is low, a sensitive topic comes up, or the user stays frustrated.</p>
+      <div class="tags"><span class="tag">Python</span><span class="tag">Gemini</span><span class="tag">FAISS</span><span class="tag">LangChain</span><span class="tag">Streamlit</span></div>
+      <div class="links"><a href="https://github.com/Riyaj-shaik/Persona-Adaptive-Support-Agent" target="_blank" rel="noopener">Code →</a></div>
+    </article>
+    <article class="card feature">
+      <span class="badge">Full stack · Live</span>
+      <h3>OrchestraTask — Task Manager</h3>
+      <p>Full-stack task manager with 6 REST endpoints, JWT/bcrypt authentication and MongoDB Atlas; each user's tasks are scoped to their account across Todo, In Progress and Done. Frontend on Netlify, backend on Render.</p>
+      <div class="tags"><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">MongoDB</span><span class="tag">JWT</span><span class="tag">JavaScript</span></div>
+      <div class="links"><a href="https://orchestratask.netlify.app" target="_blank" rel="noopener">Live demo →</a><a href="https://github.com/Riyaj-shaik/Task-manager-app" target="_blank" rel="noopener">Code →</a></div>
+    </article>
+    <article class="card">
+      <span class="badge">RAG · Local LLM</span>
+      <h3>Internal Policy Document Assistant</h3>
+      <p>Answers questions over policy PDFs with source and page citations, says so when the answer isn't in the documents, and is evaluated on a 10-question test set. Runs fully locally.</p>
+      <div class="tags"><span class="tag">Ollama</span><span class="tag">Llama 3.2 3B</span><span class="tag">sentence-transformers</span><span class="tag">ChromaDB</span></div>
+      <div class="links"><a href="https://github.com/Riyaj-shaik/Internal-Policy-Document-Assistant-RAG-" target="_blank" rel="noopener">Code →</a></div>
+    </article>
+    <article class="card">
+      <span class="badge">Data analytics</span>
+      <h3>Workforce Demand Forecasting</h3>
+      <p>Workforce planning system that analyzes demand vs. capacity, skill gaps, utilization and staffing risk to support hiring and training decisions, with a dashboard and 25 tests.</p>
+      <div class="tags"><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">SQLite</span><span class="tag">Streamlit</span></div>
+      <div class="links"><a href="https://github.com/Riyaj-shaik/workforce-demand-forecasting" target="_blank" rel="noopener">Code →</a></div>
+    </article>
+    <article class="card">
+      <span class="badge">Recommender</span>
+      <h3>E-commerce Recommender on Synthetic Data</h3>
+      <p>Generates reproducible session, cart and purchase data and recommends products without leaking future data or surfacing unavailable items; beats a popularity baseline on NDCG@10.</p>
+      <div class="tags"><span class="tag">Python</span><span class="tag">Evaluation</span><span class="tag">stdlib only</span></div>
+      <div class="links"><a href="https://github.com/Riyaj-shaik/ecommerce-reco-synth" target="_blank" rel="noopener">Code →</a></div>
+    </article>
+    <article class="card">
+      <span class="badge">Voice AI</span>
+      <h3>Collections Voicebot Design</h3>
+      <p>High-level design and Vapi agent for a loan-collections voicebot: a verification-first state machine, tool definitions for customer verification, and rules against disclosing details before verification.</p>
+      <div class="tags"><span class="tag">Vapi</span><span class="tag">Tool calling</span><span class="tag">Prompt design</span></div>
+      <div class="links"><a href="https://github.com/Riyaj-shaik/Kapture-AI-Delivery-Take-Home-Assignment-" target="_blank" rel="noopener">Code →</a></div>
+    </article>
+    <article class="card">
+      <span class="badge">ML · NLP</span>
+      <h3>Fake Profile &amp; Bot Identification</h3>
+      <p>Detects fake profiles and bots on social networks using NLP features and ML classifiers (SVM, KNN, Naive Bayes), served through a Django web app with MySQL.</p>
+      <div class="tags"><span class="tag">Scikit-learn</span><span class="tag">NLP</span><span class="tag">Django</span><span class="tag">MySQL</span></div>
+      <div class="links"><a href="https://github.com/Riyaj-shaik/Fake-profile-detection" target="_blank" rel="noopener">Code →</a></div>
+    </article>
+    <article class="card">
+      <span class="badge">Frontend · Live</span>
+      <h3>Weather App</h3>
+      <p>React app showing real-time temperature, humidity, wind and conditions from the OpenWeatherMap API, with city search and auto-suggestions.</p>
+      <div class="tags"><span class="tag">React</span><span class="tag">REST API</span></div>
+      <div class="links"><a href="https://weather-app-nine-chi-90.vercel.app/" target="_blank" rel="noopener">Live demo →</a><a href="https://github.com/Riyaj-shaik/weather-app" target="_blank" rel="noopener">Code →</a></div>
+    </article>
+  </div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <div class="exp">
+    <div class="exp-head"><strong>AI Intern · Resolence Private Limited</strong><span>Sep 2026 – Present · Hyderabad</span></div>
+    <ul class="bul">
+      <li>Working with the AI team on a highway surveillance and vehicle intelligence project that applies computer vision to live camera feeds for vehicle detection and number plate recognition.</li>
+      <li>Implemented vehicle-specific filtering and classification workflows to identify vehicle categories, including cars, trucks and other vehicle types, enabling structured vehicle-level analysis from surveillance footage.</li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <dl class="skills">
+    <dt>Languages</dt><dd><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">JavaScript</span><span class="tag">Java</span></dd>
+    <dt>AI / ML</dt><dd><span class="tag">Machine Learning</span><span class="tag">Deep Learning (TensorFlow/Keras)</span><span class="tag">NLP</span><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">Model Evaluation</span></dd>
+    <dt>GenAI</dt><dd><span class="tag">LLM APIs (Gemini, OpenAI, Claude)</span><span class="tag">RAG</span><span class="tag">Embeddings</span><span class="tag">Prompt Engineering</span><span class="tag">LangChain</span><span class="tag">AI Agents</span><span class="tag">Tool Calling</span></dd>
+    <dt>Web &amp; APIs</dt><dd><span class="tag">FastAPI</span><span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">REST APIs</span><span class="tag">React.js</span><span class="tag">HTML</span><span class="tag">CSS</span></dd>
+    <dt>Data &amp; Tools</dt><dd><span class="tag">MySQL</span><span class="tag">MongoDB</span><span class="tag">SQLite</span><span class="tag">FAISS</span><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">Postman</span></dd>
+  </dl>
+</div></section>
+
+<section><div class="wrap two">
+  <div class="exp">
+    <h2 style="margin-bottom:12px">Education</h2>
+    <strong>B.Tech, Computer Science &amp; Engineering</strong>
+    <p style="color:var(--muted)">PACE Institute of Technology and Sciences, Ongole · 2022 – 2026 · CGPA 8.36 / 10</p>
+  </div>
+  <div class="exp">
+    <h2 style="margin-bottom:12px">Certifications</h2>
+    <ul class="bul">
+      <li>AWS Machine Learning Foundations badge</li>
+      <li>HackerRank Gold &amp; Silver: Problem Solving, SQL, Python</li>
+      <li>NxtWave CCBP 4.0 MERN Full Stack program</li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <p class="lead">Hiring for an AI/ML, GenAI, Python or software engineering role? I can join immediately.</p>
+  <div class="cta">
+    <a class="btn primary" href="mailto:riyajshaik05@gmail.com">riyajshaik05@gmail.com</a>
+    <a class="btn" href="https://www.linkedin.com/in/riyaj-shaik" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="https://github.com/Riyaj-shaik" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://leetcode.com/u/Riyajshaik/" target="_blank" rel="noopener">LeetCode</a>
+  </div>
+</div></section>
+
+<footer><div class="wrap">© 2026 Riyaj Shaik</div></footer>
+</body>
+</html>
